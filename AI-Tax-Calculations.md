@@ -10,6 +10,13 @@ TaxCRM's AI-driven tax engine automates Form 1040 preparation with standard dedu
 
 ## Key Features
 
+### Supported Tax Forms  
+| Form | Purpose | Status |  
+|------|---------|--------|  
+| 1040 | Individual Return | ✅ Fully Supported |  
+| W-2  | Wage Reporting | ✅ Fully Supported |  
+| 1099-INT | Interest Income | ✅ Fully Supported |  
+
 ### Automatic 1040 Preparation
 **Inputs Processed:**
 *  📄 W-2 wages (Box 1)
