@@ -25,7 +25,7 @@ graph TD
 ```
 ## Implementation Guide
 ### 1. Document Upload Module
-# controllers/onboarding.py
+#### controllers/onboarding.py
 ```python
 def upload_document():
     """Secure document upload endpoint"""
