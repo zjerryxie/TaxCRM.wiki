@@ -72,7 +72,7 @@ CREATE TABLE client_documents (
 );
 ```
 
-###Workflow
+### Workflow
 #### 1. Upload Phase
 ```javascript
 // Frontend handling
