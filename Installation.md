@@ -97,7 +97,7 @@ MySQL connection errors   |  Verify credentials in db.py and check MySQL user 
 web2py admin inaccessible |  Ensure correct IP/port binding (-i 0.0.0.0 -p 8000)
 Database timeout          |  Increase pool_size in DAL connection string
 
-###📌 Next Steps
+### 📌 Next Steps
 * Set up SSL certificates (Let's Encrypt)
 * Configure automated backups for MySQL
 * Enable web2py scheduler for periodic tasks
