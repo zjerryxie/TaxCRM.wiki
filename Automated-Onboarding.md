@@ -25,8 +25,8 @@ graph TD
 ```
 ## Implementation Guide
 ### 1. Document Upload Module
-'''python
 # controllers/onboarding.py
+```python
 def upload_document():
     """Secure document upload endpoint"""
     if not auth.user: redirect(URL('default', 'login'))
@@ -46,5 +46,4 @@ def upload_document():
         )
         response.flash = 'Document uploaded for processing'
     return dict(form=form)
-
-'''
+```
