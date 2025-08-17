@@ -1,10 +1,13 @@
-Welcome to the TaxCRM wiki!
+# Welcome to TaxCRM!  
 
+A modern CRM for tax professionals.  
 
-Home.md (Main intro)
+## Key Features  
+- Feature 1  
+- Feature 2  
+- Feature 3  
 
-Installation.md (Setup guide)
-
-API-Documentation.md (If applicable)
-
-_Sidebar.md (For navigation, e.g., [[Home]] | [[Installation]])
+## Getting Started  
+- [[Installation]]  
+- [[User Guide]]  
+- [[FAQs]]  
