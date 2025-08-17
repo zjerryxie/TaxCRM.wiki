@@ -143,3 +143,10 @@ db.audit_log.insert(
 )
 ```
 
+### Roadmap
+Feature	| Status |	Target Release |
+--------|--------|---------------------|
+Multi-page PDF Support	|✅ Live	|v1.2|
+Handwritten Recognition	|🟡 Beta	|v1.3|
+Auto-Correction System	|❌ Planned	|v2.0|
+IRS e-File Integration	|❌ Planned	|v2.1|
