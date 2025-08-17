@@ -8,3 +8,7 @@
 1. Clone the repo:  
    ```bash  
    git clone https://github.com/zjerryxie/TaxCRM.git  
+
+2. Install dependencies:
+
+   pip install -r requirements.txt  
