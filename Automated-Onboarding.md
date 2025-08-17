@@ -47,3 +47,24 @@ def upload_document():
         response.flash = 'Document uploaded for processing'
     return dict(form=form)
 ```
+
+### 2. OCR Processing (W-2/1099)
+```python
+# models/document_processor.py
+def extract_w2_data(file_path):
+    """Extract W-2 data using AWS Textract"""
+    import boto3
+    textract = boto3.client('textract')
+    
+    with open(file_path, 'rb') as document:
+        response = textract.analyze_document(
+            Document={'Bytes': document.read()},
+            FeatureTypes=["FORMS"]
+        )
+    
+    # Map fields to W-2 boxes
+    return {
+        'wages': _find_value(response, 'W-2_Box_1'),
+        'fed_tax_withheld': _find_value(response, 'W-2_Box_2')
+    }
+```
