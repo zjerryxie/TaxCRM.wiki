@@ -22,7 +22,7 @@ graph TD
     D --> E[Form Prefill]
     E --> F[E-Signature]
     F --> G[IRS e-File Ready]
-
+```
 ## Implementation Guide
 ### 1. Document Upload Module
 '''python
