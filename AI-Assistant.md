@@ -47,7 +47,7 @@ def get_tax_context(user_id):
 
 ####  Example Response:
 
-* * "Per IRS Pub 501 (2024), your standard deduction as Head of Household is $21,900. [Learn more](https://www.irs.gov/pub501)"
+* "Per IRS Pub 501 (2024), your standard deduction as Head of Household is $21,900. [Learn more](https://www.irs.gov/pub501)"
 
 #### Implementation Status|
 
