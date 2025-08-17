@@ -97,9 +97,7 @@ CREATE TABLE client_documents (
 );
 ```
 Feature |	Implementation Status	| Next Steps |
-Key| Features
 |------|---------|--------|  
-
 Document Upload |	✅ Implemented	| Add drag-and-drop UI |
 W-2 Processing |	🟡 Partial (Box 1 only) |	Add all 20 W-2 boxes|
 1099 Recognition  |	❌ Not started	| Train ML model|
