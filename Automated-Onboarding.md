@@ -120,9 +120,10 @@ db.client_documents._common_filter = lambda query: (
 ``` 
 
 #### 3. Audit Trail
-
-vdb.onboarding_log.insert(
+```python
+db.onboarding_log.insert(
     user_id=auth.user.id,
     action='document_upload',
     metadata=request.vars
 )
+```
