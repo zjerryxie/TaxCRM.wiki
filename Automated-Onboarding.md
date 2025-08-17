@@ -82,3 +82,25 @@ function prefillForm(extractedData) {
     $('.autofilled').flash('yellow', 1000);
 }
 ```
+
+#### Database Schema
+```python
+CREATE TABLE client_documents (
+    id INT AUTO_INCREMENT,
+    user_id INT REFERENCES auth_user(id),
+    doc_type ENUM('W-2','1099-INT','1099-MISC'),
+    file_path VARCHAR(255),
+    extracted_data JSON,
+    is_verified BOOLEAN DEFAULT FALSE,
+    created_at DATETIME,
+    PRIMARY KEY (id)
+);
+```
+Feature |	Implementation Status	| Next Steps |
+Key| Features
+|------|---------|--------|  
+
+Document Upload |	✅ Implemented	| Add drag-and-drop UI |
+W-2 Processing |	🟡 Partial (Box 1 only) |	Add all 20 W-2 boxes|
+1099 Recognition  |	❌ Not started	| Train ML model|
+E-Signature	| ✅ Integrated  |	Add SMS verification|
