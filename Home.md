@@ -3,11 +3,10 @@
 A modern CRM for tax professionals.  
 
 ## 🚀 Getting Started  
-0. [[Installation]]
-1. [[Installation|Set up TaxCRM]]  
-2. [[AI Tax Calculations|Run your first tax analysis]]  
-3. [[User Guide|Explore features]]  
-4. [[FAQs|forkFrequently Asked Questions]]  
+0. [[Installation]] Set up TaxCRM
+1. [[AI Tax Calculations]] Run your first tax analysis 
+2. [[User Guide]] Explore features 
+3. [[FAQs]] forkFrequently Asked Questions 
 
 ## Key Features  
 1. [[Automated Onboarding]] – Client signup + document uploads.  
