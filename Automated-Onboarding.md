@@ -68,3 +68,17 @@ def extract_w2_data(file_path):
         'fed_tax_withheld': _find_value(response, 'W-2_Box_2')
     }
 ```
+
+### 3. Form Prefill Logic
+```python
+// static/js/onboarding.js
+function prefillForm(extractedData) {
+    // Auto-fill web2py form fields
+    $('#tax_form input[name="wages"]').val(extractedData.wages);
+    $('#tax_form select[name="filing_status"]')
+        .val(extractedData.single ? 'S' : 'MFJ');
+    
+    // Highlight automated fields
+    $('.autofilled').flash('yellow', 1000);
+}
+```
