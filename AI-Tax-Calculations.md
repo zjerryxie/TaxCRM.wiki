@@ -78,12 +78,12 @@ AI Processing:
 ## FAQ
 
 ### Can it handle itemized deductions?
-* Currently optimized for standard deductions. Itemized deduction support planned for Q4 2024.
+* Currently optimized for standard deductions. Itemized deduction support planned for Q2 2026.
 
 ### How does it stay IRS-compliant?
 * Integrates IRS Publication 17
 * Regular updates from IRS tax tables
-* Reviewed by tax professionals
+* Reviewed by tax professionals (CPA, EA)
 
 ### What about complex 1099 situations?
 * Flags unusual entries for review
