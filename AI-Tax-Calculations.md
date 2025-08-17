@@ -45,3 +45,13 @@ def process_w2(box1, box2):
         'wages': float(box1),
         'withholding': float(box2)
     }
+
+### Step 2: Tax Calculation
+```python
+# 2024 Single Filer Standard Deduction
+STANDARD_DEDUCTION = 14600
+
+def calculate_tax(income):
+    taxable_income = income - STANDARD_DEDUCTION
+    # 2024 tax brackets logic here
+    return tax_owed
