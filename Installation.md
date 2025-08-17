@@ -91,8 +91,8 @@ server {
 
 ### 🔧 Troubleshooting
 
- Issue                    |  Solution
- 
+| Issue| Solution| 
+|------|---------| 
 MySQL connection errors   |  Verify credentials in db.py and check MySQL user privileges
 web2py admin inaccessible |  Ensure correct IP/port binding (-i 0.0.0.0 -p 8000)
 Database timeout          |  Increase pool_size in DAL connection string
