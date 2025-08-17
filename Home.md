@@ -3,7 +3,6 @@
 A modern CRM for tax professionals.  
 
 ## Key Features  
-## Key Features  
 1. [[Automated Onboarding]] – Client signup + document uploads.  
 2. [[AI Tax Calculations]] – 1040 prep with real-time updates.  
 3. [[Document Management]] – Secure storage + auto-categorization.  
