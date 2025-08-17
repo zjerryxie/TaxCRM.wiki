@@ -16,6 +16,9 @@ TaxCRM's AI-driven tax engine automates Form 1040 preparation with standard dedu
 | 1040 | Individual Return | ✅ Fully Supported |  
 | W-2  | Wage Reporting | ✅ Fully Supported |  
 | 1099-INT | Interest Income | ✅ Fully Supported |  
+| 1099-DIV | Dividend Income | ✅ Fully Supported |  
+| 1099-NEC | Nonemployee Compensation | ✅ Fully Supported |  
+| 1099-MISC | Miscellaneous Information| ✅ Partially Supported |  
 
 ### Automatic 1040 Preparation
 **Inputs Processed:**
