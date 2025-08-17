@@ -6,7 +6,7 @@ A modern CRM for tax professionals.
 0. [[Installation]] Set up TaxCRM
 1. [[AI Tax Calculations]] Run your first tax analysis 
 2. [[User Guide]] Explore features 
-3. [[FAQs]] for Frequently Asked Questions 
+3. [[FAQ]] for Frequently Asked Questions 
 
 ## Key Features  
 1. [[Automated Onboarding]] – Client signup + document uploads.  
