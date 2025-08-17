@@ -1,4 +1,4 @@
-# Welcome to TaxCRM!  
+# Welcome to TaxCRM
 
 A modern CRM for tax professionals.  
 
